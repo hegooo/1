@@ -1,0 +1,18 @@
+.metro-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4em;
+    text-decoration: none;
+}
+
+.metro-icon {
+    width: 3em;
+    height: auto;
+    vertical-align: middle;
+}
+
+@media (max-width: 600px) {
+    .metro-icon {
+        width: 2em;
+    }
+}
